@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Sky Courier: Aurora Run</title>
+<meta name="description" content="A complete offline browser flight game: take off, thread eight sky rings, collect stars and land on runway 27.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720"
+    aria-label="Sky Courier flight game canvas. Use Shift and Ctrl for throttle, arrow keys to pitch and bank, G for gear, F for flaps."></canvas>
+  <noscript><p class="fallback">Sky Courier needs JavaScript enabled to fly.</p></noscript>
+</main>
+<!-- Classic scripts (not ES modules) so the game also runs from file:// offline. -->
+<script src="js/world.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/terrain.js"></script>
+<script src="js/plane.js"></script>
+<script src="js/hud.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
